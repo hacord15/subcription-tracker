@@ -9,6 +9,10 @@ export const createSubscription = async (req, res, next) => {
       user: req.user._id,
     });
 
+    await workflowClient.trigger({url,body,headers,workflowRinId, retries}:{
+      url: `${SERVER_URL}`
+    })
+
  
 
     res.status(201).json({ success: true, data: { subscription} });
