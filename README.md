@@ -38,8 +38,3 @@ It is designed with scalability and modularity in mind, using **JWT for authenti
 - **Day.js** for date/time utilities
 - **Morgan** & **Debug** for logging
 - **Nodemon** (development)
-
----
-
-## 📂 Project Structure
-
